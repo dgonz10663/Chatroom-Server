@@ -1,0 +1,12 @@
+{
+  "alice": {
+    "blocked": [],
+    "info": "I love C++",
+    "password": "pw"
+  },
+  "bob": {
+    "blocked": [],
+    "info": "",
+    "password": "pw2"
+  }
+}
